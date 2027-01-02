@@ -80,8 +80,9 @@ The last command makes the website. It stops at a link that goes nowhere, so run
 change of a document.
 
 Do you change something in `site`? Then also run `cargo fmt --check`,
-`cargo clippy --all-targets -- -D warnings` and `cargo test` in that folder, and
-`node site/tests/fork.js`.
+`cargo clippy --all-targets -- -D warnings` and `cargo test` in that folder. Then make the website,
+and run `node site/tests/fork.js` and `node site/tests/kitchen.js`. The last one needs Chrome or
+Chromium.
 
 The pipeline runs all of these on Linux too. It does not run the proofs of days 2, 4, 5, 6 and 8,
 and it does not run on Windows or macOS. So run the proof of a day again when you change the code
