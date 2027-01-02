@@ -65,7 +65,8 @@ jobs:
         env:
           CHIPS_DAY: 0
       - run: cargo fmt --check --manifest-path site/Cargo.toml
-      - run: cargo clippy --manifest-path site/Cargo.toml -- -D warnings
+      - run: cargo clippy --all-targets --manifest-path site/Cargo.toml -- -D warnings
+      - run: cargo test --manifest-path site/Cargo.toml
       - run: cargo run --manifest-path site/Cargo.toml
       - run: node site/tests/fork.js
   # Only the repository chips has the job above and the two below. In chips-play and in each fork, GitHub

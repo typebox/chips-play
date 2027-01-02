@@ -133,8 +133,8 @@ git remote -v
 **You see:** the address of your fork, two times. Is it another address? Then your copy is not from
 a fork, so do not push yet:
 
-- Do you want a fork? Do the steps 1 to 3 of [Before you start](#before-you-start). Then connect
-  your copy to it:
+- Do you want a fork? Do the steps 1 to 3 of [Make your copy](#make-your-copy). Then connect your
+  copy to it:
 
 ```powershell
 git remote set-url origin $fork
