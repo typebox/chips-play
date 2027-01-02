@@ -1,0 +1,13 @@
+requirement: RQ-back-door
+requirement-file: docs/epics/garden/requirements/RQ-back-door.md
+requirement-sha256: 8b3ae0df7c01f4e4b0cff672c9dd7411840fb7dc78c7a8f5c3e1f3866a78b505
+build-sha256: 221dd9a75970db077b86f8a4b7a3ea9645dad8c532e27f8cae0fbd940674fa0f
+verdict: pass
+tool: garden-test
+tool-version: 0.9 beta
+receipt-file: chips.lock/RQ-back-door.txt
+receipt-sha256: e2f63360652e2ef886c479bd20d115692aff83619398813ae7835b06fe3d0645
+signature-file: chips.lock/RQ-back-door.txt.sig
+signature-sha256: 9e524b6a651061ecc242f61458ab78f02860163c9f93d371c5d44053decc6de1
+signer: ben
+signers-sha256: d7a039499f7e644e44b582030e9ae3042aa6a6128e0269dcc36b4a35f0aadb9d

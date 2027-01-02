@@ -1,0 +1,13 @@
+requirement: RQ-one-door
+requirement-file: docs/epics/house/requirements/RQ-one-door.md
+requirement-sha256: 30a003d1f0b4f4655aa02660c36a0a3b5807521d79e99200c94b3deb6aedaee3
+build-sha256: a29968fad2e782aa9f2040a35f05adb97ed8979eb1f572c8c8ea78637e275f3c
+verdict: pass
+tool: door-test
+tool-version: 2.1.0
+receipt-file: chips.lock/RQ-one-door.txt
+receipt-sha256: f8bc4fb6663f4bd20a94428e760ff8b43c61eafa945abc529d9728dc9cff4f45
+signature-file: chips.lock/RQ-one-door.txt.sig
+signature-sha256: cb043804ad76b1c439a0e14075dc5276d4f1638b9fac93aa59a5ec9484ab638f
+signer: ana
+signers-sha256: d7a039499f7e644e44b582030e9ae3042aa6a6128e0269dcc36b4a35f0aadb9d

@@ -1,0 +1,7 @@
+receipt: 1
+requirement: RQ-the-door-of-the-small-house-at-the-end-of-the-long-garden-opens-from-the-inside
+requirement-sha256: c3caac88fcb650c5057c0c93437dc7dd58a489f6acca59ab77f765ff5c239f46
+build-sha256: 221dd9a75970db077b86f8a4b7a3ea9645dad8c532e27f8cae0fbd940674fa0f
+verdict: pass
+tool: door-test
+tool-version: 2.1.0

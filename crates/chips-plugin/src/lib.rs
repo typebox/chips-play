@@ -126,7 +126,8 @@ pub trait GateQuestion {
     /// - a file that cannot be read, or that has the wrong form, is a line in `unclear`.
     ///
     /// A folder with signatures is read in two steps. `read_folder` names each signature and does
-    /// not open it, and `chips_lock::read_signatures` opens each one and gives its problems too.
+    /// not open it. `chips_lock::read_signed` opens each one and gives its problems too, and
+    /// `chips_lock::read_signatures` calls it and keeps only the signatures.
     /// A question that checks a signature uses `chips_gate::check_signed`, as the receipts and the
     /// waivers do.
     ///

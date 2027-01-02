@@ -1,0 +1,13 @@
+requirement: RQ-a
+requirement-file: docs/requirements/RQ-a.md
+requirement-sha256: 120f9df6b427a44a96241cdb13d0878e54a13bdfeb4afd3e2c59bffda910d011
+build-sha256: 221dd9a75970db077b86f8a4b7a3ea9645dad8c532e27f8cae0fbd940674fa0f
+verdict: pass
+tool: door-test
+tool-version: 2.1.0
+receipt-file: chips.lock/RQ-a.txt
+receipt-sha256: 7a4de8e452d2fff71c613f96594bd02fb4c94b03f88d14914b5b55f70b8855c8
+signature-file: chips.lock/RQ-a.txt.sig
+signature-sha256: 23bc39361c914c3102e0a081552be813537fe73ce3a9240801e641075fc15e4b
+signer: ana
+signers-sha256: d7a039499f7e644e44b582030e9ae3042aa6a6128e0269dcc36b4a35f0aadb9d

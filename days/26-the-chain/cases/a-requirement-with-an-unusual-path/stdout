@@ -1,0 +1,13 @@
+requirement: RQ-one-door
+requirement-file: docs/the höuse/requirements/a door/RQ-one-door.md
+requirement-sha256: 30a003d1f0b4f4655aa02660c36a0a3b5807521d79e99200c94b3deb6aedaee3
+build-sha256: 221dd9a75970db077b86f8a4b7a3ea9645dad8c532e27f8cae0fbd940674fa0f
+verdict: pass
+tool: door-test
+tool-version: 2.1.0
+receipt-file: chips.lock/RQ-one-door.txt
+receipt-sha256: 71a20d87b93f9b64b3bf5fb31ee9200e52d99b696e4f36b5b04082e88189437c
+signature-file: chips.lock/RQ-one-door.txt.sig
+signature-sha256: b2216826332e613980685cd88a92a56dbd383624b4fd047d274e13b5a84489ab
+signer: ana
+signers-sha256: d7a039499f7e644e44b582030e9ae3042aa6a6128e0269dcc36b4a35f0aadb9d

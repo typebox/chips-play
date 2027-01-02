@@ -40,3 +40,4 @@ Solve the day first, and then read the page: some of them say what was difficult
 | [Graph](graph.md) | 23 | Points and the lines between them, and you can walk along a line from each end. |
 | [Determinism](determinism.md) | 24 | The same input gives the same output, each time. Or it does not. |
 | [Prompt injection](prompt-injection.md) | 25 | A text that a model reads can give it orders. |
+| [Chain of trust](chain-of-trust.md) | 26 | Each thing is good because another one says so, and the last one you must trust yourself. |

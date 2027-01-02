@@ -13,7 +13,7 @@ can run them.
   their lenses (day 9), and to use the dictionary (day 14).
 - **Days 1 to 8** make the core. After day 8 the core is complete.
 - **Day 9** is the first day whose evidence chips records itself, with the build of day 8.
-- **Days 9 to 26** are plugins. You can leave each one out of a build. Day 26 is not built yet.
+- **Days 9 to 26** are plugins. You can leave each one out of a build.
 
 ---
 
@@ -311,24 +311,38 @@ You learn to use a model as a reader that raises questions. It never opens the g
 - **Needs:** days 20, 21, 23 and 24.
 
 ### Day 26. chips checks chips
-You learn to read the whole chain, from the fingerprint of day 1 to this build.
-- **Requirement:** the gate of the build of day 25 passes on this repository, and a person can check
-  each receipt with only `sha256sum` and `ssh-keygen`.
-- **Cases:** the full chain; one broken link anywhere in it is found and named.
+You learn to read the whole chain, from the fingerprint of day 1 to the person who signed.
+- **Requirement:** `chips chain <folder> <build> <signers> <id>` shows each file, each fingerprint
+  and the signer behind the yes for one requirement. When there is no yes, it shows the findings of
+  the gate for it. `chips gate` says yes exactly when `chips chain` says yes for each id.
+- **On chips itself:** the gate says no on this repository until a person signed a receipt for each
+  requirement, for one build. That yes is only worth something when each verdict is true for that
+  build, and the gate cannot see that. A person can check each receipt with only `sha256sum`, `grep`
+  and `ssh-keygen`.
+- **Cases:** the full chain; each part broken alone; more than one broken part; a broken part of
+  another requirement, which changes nothing; each file that the gate refuses.
+- **Judge:** `sha256sum`, `ssh-keygen` and a second program on random repositories. It also compares
+  the chain of each id with the gate.
+- **No proof:** the comparison has its proof since day 8, and this day adds no second one.
+- **New word:** chain.
 - **Needs:** each day before it.
 
 ---
 
 ## After day 26
 
-More plugins, in no order yet:
+More plugins, in no order yet. Each one answers a question:
 
-- a list of checks for a pipeline
-- a map of the code as pages
-- probes of a running service
-- notes for AI agents
-- a warning for a decision that already exists
-- a command that moves a repository from an older chips
+- **The verdict and the test run:** the receipt says "pass". Did the test tool say so too?
+- **A promise that is gone:** did a change lose a requirement with no message?
+- **How each promise is shown:** which requirements have no test, and did somebody decide that?
+- **Code with no promise:** which code does no requirement explain?
+- **The rules of the gate:** did a change also change who can sign, or the checks?
+- **Reports of other test tools:** did the tests in Rust, C# or Python pass?
+- **A planted mistake:** the model raised no flag. Is all good, or did it not look?
+- **The life of a decision:** did a later decision replace this one?
+- **One list of checks:** do the developer and the pipeline run the same checks?
+- **Notes for AI agents:** how does an AI agent learn to ask chips before it changes the code?
 
 An idea for the website: a console in which the real chips runs. Rust can compile this repository to
 WebAssembly, and the page gives it a small project in memory. A visitor asks the gate, changes one

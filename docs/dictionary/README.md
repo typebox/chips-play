@@ -16,6 +16,7 @@ words that we do not write for this meaning. A word comes here on its day, and n
 | [build](build.md) | 0 | A program that you can run, as its exact bytes. A build of chips has a list of plugins. |
 | [builder](builder.md) | 0 | The person or the AI model that writes the code of a day. |
 | [case](case.md) | 0 | One test of a build from outside: files and arguments go in, output and an exit code come out. |
+| [chain](chain.md) | 26 | All that a yes for one requirement stands on: the requirement, the build, the receipt, its signature, the signer and the list of signers. Nothing in the chain protects the list. |
 | [core](core.md) | 0 | The part of chips that you must trust. It is the crate `chips-core`. |
 | [coverage report](coverage-report.md) | 21 | The file in which a tool writes how often each line of a program ran. It is not the report of a test tool, which says what happened to each test. |
 | [current](current.md) | 8 | What a receipt is when the requirement, the build and the signature all still agree with it. A waiver is current when the requirement, the signature and the last date agree. A trace is current when its tests and its files did not change. |

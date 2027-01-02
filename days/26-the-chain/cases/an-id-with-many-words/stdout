@@ -1,0 +1,13 @@
+requirement: RQ-the-door-of-the-small-house-at-the-end-of-the-long-garden-opens-from-the-inside
+requirement-file: docs/requirements/RQ-the-door-of-the-small-house-at-the-end-of-the-long-garden-opens-from-the-inside.md
+requirement-sha256: c3caac88fcb650c5057c0c93437dc7dd58a489f6acca59ab77f765ff5c239f46
+build-sha256: 221dd9a75970db077b86f8a4b7a3ea9645dad8c532e27f8cae0fbd940674fa0f
+verdict: pass
+tool: door-test
+tool-version: 2.1.0
+receipt-file: chips.lock/RQ-the-door-of-the-small-house-at-the-end-of-the-long-garden-opens-from-the-inside.txt
+receipt-sha256: b3a1833d7957ed061d1af051b4547e4fed18078a341642970d59602114162f8a
+signature-file: chips.lock/RQ-the-door-of-the-small-house-at-the-end-of-the-long-garden-opens-from-the-inside.txt.sig
+signature-sha256: 1d151d02257d956d48a7859f3099588cbe02d9403442d0f38da7d8c9295b865d
+signer: ana
+signers-sha256: d7a039499f7e644e44b582030e9ae3042aa6a6128e0269dcc36b4a35f0aadb9d

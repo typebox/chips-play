@@ -1,0 +1,5 @@
+chain
+work
+./work/nothing
+./work/../work/people
+RQ-one-door
