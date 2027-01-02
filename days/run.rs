@@ -15,7 +15,7 @@
 use sha2::{Digest, Sha256};
 use std::collections::BTreeMap;
 use std::ffi::OsString;
-use std::io::{Read, Write};
+use std::io::{ErrorKind, Read, Write};
 use std::net::{TcpListener, TcpStream};
 use std::path::{Path, PathBuf};
 use std::process::{Command, Output, Stdio};
@@ -127,8 +127,11 @@ fn serve(mut stream: TcpStream, server: &Server) -> Call {
     let (mut all, mut part) = (Vec::new(), [0; 4096]);
     let mut ends_at = None;
     while ends_at.is_none_or(|end| all.len() < end) {
-        let Ok(n @ 1..) = stream.read(&mut part) else {
-            break;
+        let n = match stream.read(&mut part) {
+            Ok(n @ 1..) => n,
+            // A busy computer can pause this program. That ends the read, and not the request.
+            Err(e) if e.kind() == ErrorKind::Interrupted => continue,
+            _ => break,
         };
         all.extend_from_slice(&part[..n]);
         if let Some(head) = all.windows(4).position(|w| w == b"\r\n\r\n") {

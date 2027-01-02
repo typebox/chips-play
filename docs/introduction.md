@@ -1,85 +1,112 @@
 # An introduction to chips
 
-Read this page first. It says what chips is for, and how its documents work together. It needs no
-knowledge of the code.
+Think of a shop that sells chips. A sign on the wall says: "We fry only in plant oil."
 
-chips is a tool, and this repository is a course in which you write it yourself. There is a finished
-example of each open day. It is not ready yet, so do not use it for real work.
+A guest who eats no meat asks: "Is that still true today?"
 
-**All that this page describes is there today, with one large gap: chips does not see your tests
-run.** A person types the result of a test. [What a yes does not say](#what-a-yes-does-not-say)
-explains it, and [the plan](plan.md) has the days to come. The example build is in the repository
-chips. In the repository chips-play, you write that code yourself.
+The owner read the label on the oil last month, and it was plant oil. But since then, a new can of
+oil came. Did somebody read that label too? The owner thinks so. Nobody wrote it down.
 
-## The question
+The people who make a computer program have the same problem. They promise things too, such as
+"nobody gets in with a wrong password". Somebody tests the promise, and all is well. Then the
+program changes, week after week. Is the promise still true? People think so.
 
-Your team ships a program. One exact version of it, byte for byte, is a **build**. Somebody asks:
-"You promised that it refuses a wrong password. How do you know that it does, in this version?"
+**chips is a computer program that keeps a signed note for each promise.** We call that note a
+**receipt**. It says what was promised, what the test said, and for which version of the program.
+When somebody later changes the promise or the program, chips says: "This receipt is old. Test
+again."
 
-Most teams have the parts of an answer, but the parts are not tied together. The promise is in one
-place, the test is in another place, and the result of the test is gone. Perhaps the promise changed
-after the test. Perhaps the test ran on another version.
+In the shop, the promise is the sign. The test is to read the label. The program is the can of oil.
+And the receipt is the note that nobody wrote: "I read the label of this can", with a name under it.
 
-chips ties the promise, the result of its test and the program together. It tells you when the
-promise or the program changes.
+chips does not do the test. A person must still read the label, and chips cannot know if that person
+told the truth. But it knows which promises somebody must test again, and it does not forget one.
 
-Do you know a programming language with static types? There, a tool stops you when two parts of the
-code do not agree. You can think of chips as static types for business requirements. It stops a
-release when the requirement or the program is not the one that a person signed for.
+That is the idea. The rest of this page says the same with more details.
 
-Do you write no code? [The website](https://typebox.github.io/chips/follow/) explains each day
-without code.
+## The idea, step by step
 
-## The idea
-
-| Step | The question | What chips keeps |
+| The question | In the shop | In chips |
 |---|---|---|
-| 1 | What did we promise? | A **requirement**: a small document that is true or false |
-| 2 | Who checked it, and what did they say? | **Evidence**: the tool, its version and its verdict |
-| 3 | For which program? | The **fingerprint** of the exact program: a short text that changes when one byte changes |
-| 4 | Who stands behind this? | A **receipt** with all of that. A person signs it, and the **signature** is in a second file |
-| 5 | Is it still true today? | One yes or no. `chips check` gives it for one receipt, and the **gate** gives it for a whole repository |
+| What did we promise? | The sign on the wall | A **requirement**: a small document that says one thing that must be true |
+| Who looked, and what did they find? | "I read the label. It is plant oil." | **Evidence**: what was used for the test, and the result. The result is "pass" or "fail", and we call it the **verdict** |
+| What did they look at? | This sign, and this can of oil | Two **fingerprints**: one of the requirement, and one of the program |
+| Who says so? | The name under the note | The receipt has all of this, and a person gives it a digital **signature** |
+| Is it still true today? | Is it the same sign, and the same oil? | One answer: yes or no |
 
-A **verdict** is "pass" or "fail".
+A **fingerprint** is a short code that a computer makes from a document or from a program. The same
+document always gives the same code. Change one letter, and the code is different. So chips can see
+a change without reading all of it.
 
-Change one byte of the requirement or of the program, and its fingerprint changes. Then the receipt
-does not agree any more, and chips says no until somebody checks again. `chips check` does that for
-one receipt. The gate does it for each requirement of a repository, and one "no" is enough to stop.
+The last step is the important one. chips makes the two fingerprints again, and compares them with
+those in the receipt. When one of them is different, chips says no, until somebody tests again and
+signs a new receipt.
 
-How do you know who made the receipt? The person **signs** it. A signature comes from a private key,
-which only that person has. Each person who has the public key can check it. Change one byte of the
-receipt, and the signature is not good any more.
-
-chips checks signatures, but it never makes one and never sees a private key. So a person signs with
-another tool. We use `ssh-keygen`, because most computers already have it.
+Before a team gives a new version to its customers, it can ask chips about all promises at the same
+time. This question is the **gate**. One "no" is enough to stop.
 
 Three things are always true:
 
-- **chips is never the judge.** A test runner or a proof tool gives the verdict. A person types it,
-  and chips files it. chips cannot know if it is true.
+- **chips is never the judge.** The test gives the result, and a person writes it down. chips
+  compares and remembers.
 - **"I do not know" is not "yes".** When chips cannot do the work, it says so, and not that all is
   well.
-- **You can check chips.** Common tools that know nothing about chips, such as `sha256sum` and
-  `ssh-keygen`, must agree with each fingerprint and with each good signature.
+- **You can check chips.** Other programs make the same fingerprints, and they can check each
+  signature too.
 
 ## What a yes does not say
 
-A yes of the gate says this: for each requirement, a person on your list signed a receipt with the
-verdict "pass". The requirement and the program are still the same, byte for byte. That is much, but
-it is not all that you want to know:
+When chips says yes, this is what you know. For each promise, a person on your list signed that the
+result was "pass". And since then, nobody changed the promise or the program. That is much, but it
+is not all that you want to know:
 
-- **It does not say that there is a test.** The gate reads the receipts, and it does not look for
-  tests. `chips tests` and the commands for Rust, C# and Python show which requirements have no test
-  with their tag.
-- **It does not say that the test passed.** A person types "pass", the tool and its version.
-  `chips verdicts` reads some reports of test tools, but no command compares its answer with a
-  receipt.
-- **It does not say that the test ran on this program.** chips takes the fingerprint of the file
-  that you name.
+- **It does not say that there is a test.** The gate reads only the receipts. Other commands of
+  chips show which promises have no test.
+- **It does not say that the test passed.** A person types "pass", and no command compares that with
+  the report of the test tool.
+- **It does not say that the test used this program.** chips takes the fingerprint of the file that
+  you name.
 - **It does not say that the person was careful.** A person can sign and not read.
 
-So today a yes shows who answers for each promise, and for which exact bytes. That person must look
-at the tests.
+So a yes shows who answers for each promise, and for which version. That person must look at the
+tests. chips cannot do that for them.
+
+## A tool, and a course
+
+chips is a tool, and this project is also a course. In the course, you write chips yourself, one
+**day** at a time. There is a finished example of each open day. It is not ready yet, so do not use
+it for real work. [The plan](plan.md) has the days to come.
+
+- **Do you write no code?** [The website](https://typebox.github.io/chips/follow/) tells you each
+  day without code.
+- **Do you write code?** The example is in the repository chips. In the repository chips-play, you
+  write that code yourself. Start with [day 0](../days/00-the-empty-tool/README.md).
+
+You know the idea of chips now, and you can stop here. The rest of this page is for people who want
+to work with it.
+
+## The same idea for a programmer
+
+One exact version of a program, byte for byte, is a **build**. Most teams have the parts of an
+answer: the promise, the test and its result. But the parts are not tied together. Perhaps the
+promise changed after the test, or the test ran on another build. In chips, the receipt holds two
+fingerprints: the one of the requirement, which is the business rule, and the one of the build. The
+build is the file that you ship, and not the source code. So a change of the code ends a receipt
+when the build changes. The approval of day 20 and the trace of day 21 take the fingerprints of
+source files: the tests, and the code that they ran.
+
+Do you know a programming language with static types? There, a tool stops you when two parts of the
+code do not agree. You can think of chips as static types for business requirements. It stops a
+release when the requirement or the build is not the one that a person signed for.
+
+`chips check` gives the answer for one receipt, and `chips gate` gives it for each requirement of a
+repository.
+
+A signature comes from a private key, which only that person has. Each person who has the public key
+can check it. Change one byte of the receipt, and the signature is not good any more. It is in a
+second file, next to the receipt. chips checks signatures, but it never makes one and never sees a
+private key. So a person signs with another tool. We use `ssh-keygen`, because most computers
+already have it. And `sha256sum` gives the same fingerprints as chips.
 
 ## The documents
 
@@ -150,24 +177,30 @@ the fingerprint of the promise.
 
 This is what each day adds.
 
-Days 1 and 2 make fingerprints, and day 3 checks signatures. Day 4 reads one requirement, day 5
-writes one item of evidence, and day 6 ties them to one build in a receipt. Day 7 says who signed
-the receipt, and day 8 says if it is still true today. Day 9 finds each requirement of a repository,
-and day 10 keeps the receipts in one place. Day 11 finds the tests of each requirement, and day 12
-takes their verdicts from a report. Day 13 is the gate: one yes or no for a whole repository. Day 14
-looks for words that the dictionary does not want. Day 15 finds the tests of a requirement in Rust
-code, day 16 finds them in C#, and day 17 in Python. Day 18 is a second gate. It also takes a
-waiver, in which a person accepts for some time that a requirement has no current receipt. Day 19 is
-the full gate. It also stops for a debt, in which the team wrote what it still owes, when that debt
-is past its due date. Day 20 adds the approval, in which a person says yes to the exact text of a
-requirement and its tests. It ends when one of them changes. Day 21 reads which lines of the program
-the tests of a requirement ran, and says when that list is old. Day 22 reads a change of the
-program, and names each requirement whose tests ran a line that changes. Day 23 joins all of this:
-for one line of a file, it names the requirements behind it, with their tests. Day 24 sends one
-question to an AI model and keeps a record of both sides. It is the only part of chips that uses the
-network. Day 25 makes a question about one requirement, its tests and its code, and shows each doubt
-of the model as a flag. A flag is a question for a person, and no gate reads it. Day 26 shows what
-stands behind the yes for one requirement: each file, its fingerprint and the signer.
+- **The receipt.** Days 1 and 2 make fingerprints, and day 3 checks signatures. Day 4 reads one
+  requirement, day 5 writes one item of evidence, and day 6 ties them to one build in a receipt. Day
+  7 says who signed the receipt, and day 8 says if it is still true today.
+- **A whole repository.** Day 9 finds each requirement, and day 10 keeps the receipts in one place.
+  Day 11 finds the tests of each requirement, and day 12 takes their verdicts from a report. Day 13
+  is the gate: one yes or no for all of them. Day 14 looks for words that the dictionary does not
+  want.
+- **Tests in other languages.** Day 15 finds the tests of a requirement in Rust code, day 16 finds
+  them in C#, and day 17 in Python.
+- **What people decide.** Day 18 is a second gate. It also takes a waiver, in which a person accepts
+  for some time that a requirement has no current receipt. Day 19 is the full gate. It also stops
+  for a debt, in which the team wrote what it still owes, when that debt is past its due date. Day
+  20 adds the approval, in which a person says yes to the exact text of a requirement and its tests.
+  It ends when one of them changes.
+- **A change of the program.** Day 21 reads which lines of the program the tests of a requirement
+  ran, and says when that list is old. Day 22 reads a change, and names each requirement whose tests
+  ran a line that changes. Day 23 joins all of this: for one line of a file, it names the
+  requirements behind it, with their tests.
+- **An AI model as a reader.** Day 24 sends one question to an AI model and keeps a record of both
+  sides. It is the only part of chips that uses the network. Day 25 makes a question about one
+  requirement, its tests and its code, and shows each doubt of the model as a flag. A flag is a
+  question for a person, and no gate reads it.
+- **Behind the yes.** Day 26 shows what stands behind the yes for one requirement: each file, its
+  fingerprint and the signer.
 
 The cases of all days run with one command, `cargo test`. chips can find the tests that are written
 in Gherkin, but its own cases are not in that language. So people still check two things: that each
