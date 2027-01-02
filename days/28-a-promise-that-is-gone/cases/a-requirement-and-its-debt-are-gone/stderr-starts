@@ -1,0 +1,2 @@
+RQ-fire-exit: requirement: docs/epics/house/requirements/RQ-fire-exit.md
+RQ-fire-exit: debt: chips.debts/RQ-fire-exit.txt

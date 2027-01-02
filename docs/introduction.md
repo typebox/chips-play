@@ -202,6 +202,8 @@ This is what each day adds.
 - **Behind the yes.** Day 26 shows what stands behind the yes for one requirement: each file, its
   fingerprint and the signer. Day 27 compares each receipt with the report of the test tool. A
   person can do that before they sign.
+- **What is gone.** The gate asks only about what is there. Day 28 compares two states of one
+  repository, and names each requirement and each debt that is in the older state only.
 
 The cases of all days run with one command, `cargo test`. chips can find the tests that are written
 in Gherkin, but its own cases are not in that language. So people still check two things: that each

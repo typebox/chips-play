@@ -1,0 +1,4 @@
+RQ-a: requirement: docs/requirements/RQ-a.md
+RQ-a: debt: chips.debts/RQ-a.txt
+RQ-a-b: debt: chips.debts/RQ-a-b.txt
+RQ-a1: requirement: docs/requirements/RQ-a1.md

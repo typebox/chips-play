@@ -1,0 +1,4 @@
+debt: 1
+requirement: RQ-fire-exit
+owed: the door also opens from the outside
+due-date: 2000-01-01

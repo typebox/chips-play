@@ -1,0 +1,4 @@
+RQ-a: requirement: docs/d/requirements/RQ-a.md
+RQ-a-b: requirement: docs/c/requirements/RQ-a-b.md
+RQ-a1: requirement: docs/b/requirements/RQ-a1.md
+RQ-ab: requirement: docs/a/requirements/RQ-ab.md

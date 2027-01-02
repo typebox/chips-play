@@ -41,4 +41,5 @@ document can move to another epic and keep its id.
 | [The Audit](audit/README.md) | 25 | An AI model compares a requirement with its tests and its code, and raises flags. A flag is a question for a person, and no gate reads it. |
 | [The Chain](chain/README.md) | 26 | What stands behind the yes for one requirement? chips shows each file, its fingerprint and the signer, or the findings of the gate. |
 | [The Receipt and the Test Run](check-run/README.md) | 27 | The receipt says `pass`. Did the test tool say so too? chips compares each receipt with the report, and names each point that does not agree. |
+| [The Promise That Is Gone](lost/README.md) | 28 | The gate cannot ask about a requirement that is not there any more. chips compares two folders, and names each requirement and each debt that is gone. |
 | [Foundations](foundations/README.md) | all | The choices for all of chips and for this repository: who the judge is, what is in a build, and how we write. |

@@ -13,7 +13,7 @@ can run them.
   their lenses (day 9), and to use the dictionary (day 14).
 - **Days 1 to 8** make the core. After day 8 the core is complete.
 - **Day 9** is the first day whose evidence chips records itself, with the build of day 8.
-- **Days 9 to 27** are plugins. You can leave each one out of a build.
+- **Days 9 to 28** are plugins. You can leave each one out of a build.
 
 ---
 
@@ -340,13 +340,25 @@ You learn to compare two records of one event, and to say no when one of them is
 - **New word:** test run.
 - **Needs:** days 10 and 12.
 
+### Day 28. A promise that is gone
+You learn to ask about a thing that is not there any more, and why a count is not enough.
+- **Requirement:** `chips lost <before> <after>` says yes only when each requirement and each debt
+  of the first folder is in the second one too. Else it names each one that is gone.
+- **Cases:** a requirement that is gone; a debt that is gone; both; one gone and one new, with the
+  same count; another path or other words, which change nothing; another id; a folder that chips
+  refuses, in the first place, in the second and in both.
+- **Judge:** `comm` on two lists of `chips find`, and a second program on random pairs of
+  repositories.
+- **What it does not say:** if somebody wanted the change, and if the words of a promise became
+  weaker.
+- **Needs:** days 9 and 19.
+
 ---
 
-## After day 27
+## After day 28
 
 More plugins, in no order yet. Each one answers a question:
 
-- **A promise that is gone:** did a change lose a requirement with no message?
 - **How each promise is shown:** which requirements have no test, and did somebody decide that?
 - **Code with no promise:** which code does no requirement explain?
 - **The rules of the gate:** did a change also change who can sign, or the checks?

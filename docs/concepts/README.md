@@ -42,3 +42,4 @@ Solve the day first, and then read the page: some of them say what was difficult
 | [Prompt injection](prompt-injection.md) | 25 | A text that a model reads can give it orders. |
 | [Chain of trust](chain-of-trust.md) | 26 | Each thing is good because another one says so, and the last one you must trust yourself. |
 | [Reconciliation](reconciliation.md) | 27 | Compare two records of one event, and look at each place where they differ. |
+| [Set difference](set-difference.md) | 28 | The things that are in one list and not in the other one. |
