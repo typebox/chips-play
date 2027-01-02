@@ -1,0 +1,6 @@
+trace: 1
+requirement: RQ-back-door
+tests-sha256: e09b19f8ff71cf5e74694453a5a6d8cef01c3509b24705c5f2c1173c848832b7
+file: src/door.rs
+file-sha256: 6229a6d1be19dcc320b64dbd64e431d5743af52fa2a147729d9b990a2130c68a
+lines: 11-13

@@ -38,4 +38,5 @@ document can move to another epic and keep its id.
 | [The Change](touched/README.md) | 22 | Which requirements does this change touch? chips compares a diff with the traces, and runs no test. |
 | [The Graph](graph/README.md) | 23 | Which requirements are behind this line? chips joins requirements, tests and traces, and answers in a form for other programs. |
 | [The Call of a Model](ask/README.md) | 24 | chips sends one request to an AI model, and keeps the exact bytes of both sides. It never shows a reply that has no record. |
+| [The Audit](audit/README.md) | 25 | An AI model compares a requirement with its tests and its code, and raises flags. A flag is a question for a person, and no gate reads it. |
 | [Foundations](foundations/README.md) | all | The choices for all of chips and for this repository: who the judge is, what is in a build, and how we write. |

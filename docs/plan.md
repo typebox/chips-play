@@ -13,8 +13,7 @@ can run them.
   their lenses (day 9), and to use the dictionary (day 14).
 - **Days 1 to 8** make the core. After day 8 the core is complete.
 - **Day 9** is the first day whose evidence chips records itself, with the build of day 8.
-- **Days 9 to 26** are plugins. You can leave each one out of a build. Days 25 and 26 are not built
-  yet.
+- **Days 9 to 26** are plugins. You can leave each one out of a build. Day 26 is not built yet.
 
 ---
 
@@ -299,13 +298,17 @@ cases use a false server, so they cost nothing.
 
 ### Day 25. The audit
 You learn to use a model as a reader that raises questions. It never opens the gate.
-- **Requirement:** the model compares the requirement, the tests and the code. Its finding is a flag
-  for a person. No answer of a model changes the gate from no to yes.
-- **Cases:** a planted error is flagged; a model that says "all good" does not open the gate; a
-  changed requirement needs a new audit.
-- **Proof:** no answer of a model turns the gate from no to yes.
+- **Requirement:** `chips audit-request <folder> <traces> <id> <model>` prints a request with the
+  requirement, its tests and its code. You send it with `chips ask`.
+  `chips audit <folder> <traces> <audits>` then shows each flag of the model. A flag is a question
+  for a person.
+- **Cases:** a flag; `no flag`; a reply in another form; a changed requirement, test or file, which
+  needs a new audit; each gate with a model that says "no flag", and the gate still says no.
+- **Judge:** a second program on random repositories and replies, and `cmp` for the request.
+- **No proof:** no gate reads the audits, so there is no small function to prove. [The
+  decision](epics/audit/decisions/DD-gates-do-not-read-audits.md) says why.
 - **New words:** audit, flag.
-- **Needs:** days 20, 21 and 24.
+- **Needs:** days 20, 21, 23 and 24.
 
 ### Day 26. chips checks chips
 You learn to read the whole chain, from the fingerprint of day 1 to this build.
@@ -348,7 +351,7 @@ byte, and asks again. The console is then the same program, so it cannot give an
 - **Who writes the code?** A small AI model writes the code of the example build. It does one day at
   a time, from the puzzle and the cases. A better model or a person can replace it, against the same
   cases. [CONTRIBUTING](../CONTRIBUTING.md) has the rules.
-- **Where do we use proofs?** On days 2, 4, 5, 6, 8 and 25: small logic. There a wrong "yes" is
+- **Where do we use proofs?** On days 2, 4, 5, 6 and 8: small logic. There a wrong "yes" is
   dangerous, and examples can miss the bad input. Not on day 1, because `sha2` does that work and
   `sha256sum` is the better check.
 - **Which signatures?** SSH signatures with Ed25519 keys, checked with the crate `ed25519-dalek`.

@@ -1,0 +1,6 @@
+trace: 1
+requirement: RQ-fire-exit
+tests-sha256: fe12478aad77745400582910a37dbce49785bf8b99f517b1db3ca36bd8d8d578
+file: src/door.rs
+file-sha256: 6229a6d1be19dcc320b64dbd64e431d5743af52fa2a147729d9b990a2130c68a
+lines: 5

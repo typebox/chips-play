@@ -165,7 +165,8 @@ the tests of a requirement ran, and says when that list is old. Day 22 reads a c
 program, and names each requirement whose tests ran a line that changes. Day 23 joins all of this:
 for one line of a file, it names the requirements behind it, with their tests. Day 24 sends one
 question to an AI model and keeps a record of both sides. It is the only part of chips that uses the
-network.
+network. Day 25 makes a question about one requirement, its tests and its code, and shows each doubt
+of the model as a flag. A flag is a question for a person, and no gate reads it.
 
 The cases of all days run with one command, `cargo test`. chips can find the tests that are written
 in Gherkin, but its own cases are not in that language. So people still check two things: that each

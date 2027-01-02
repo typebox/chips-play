@@ -39,3 +39,4 @@ Solve the day first, and then read the page: some of them say what was difficult
 | [Test selection](test-selection.md) | 22 | Start with the tests that a change can break. |
 | [Graph](graph.md) | 23 | Points and the lines between them, and you can walk along a line from each end. |
 | [Determinism](determinism.md) | 24 | The same input gives the same output, each time. Or it does not. |
+| [Prompt injection](prompt-injection.md) | 25 | A text that a model reads can give it orders. |

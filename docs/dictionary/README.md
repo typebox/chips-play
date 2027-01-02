@@ -12,6 +12,7 @@ words that we do not write for this meaning. A word comes here on its day, and n
 | [API key](api-key.md) | 24 | A secret text that a service gives to a person. Who has it can use the service, and that person pays. |
 | [approval](approval.md) | 20 | A signed file in which a person says yes to the exact text of a requirement and of its test files, if it has any. It ends when one of them changes. |
 | [attempt](attempt.md) | 12 | One start of a test, or of one row of its examples. A tool can start it again when it did not pass, and that is a second attempt. |
+| [audit](audit.md) | 25 | A record in which an AI model compared one requirement with its tests and its code. It raises flags, and it decides nothing. |
 | [build](build.md) | 0 | A program that you can run, as its exact bytes. A build of chips has a list of plugins. |
 | [builder](builder.md) | 0 | The person or the AI model that writes the code of a day. |
 | [case](case.md) | 0 | One test of a build from outside: files and arguments go in, output and an exit code come out. |
@@ -26,6 +27,7 @@ words that we do not write for this meaning. A word comes here on its day, and n
 | [evidence](evidence.md) | 5 | A verdict with its source: the tool, its version, the exact requirement and the exact build. A person types the verdict, the tool and the version. chips does not check that they are true. |
 | [finding](finding.md) | 13 | One thing that makes the gate say no. It has the id of a requirement, a word for the point that is wrong, and a reason. |
 | [fingerprint](fingerprint.md) | 1 | The SHA-256 of some bytes, as 64 characters. The same bytes always have the same fingerprint. |
+| [flag](flag.md) | 25 | One reason for a doubt, from an audit. It is a question for a person. |
 | [gate](gate.md) | 13 | The question before a release, with yes or no as its answer: does each requirement have a current receipt for this build? The gate of day 18 also takes a current waiver. The full gate of day 19 also asks for late debts, and since day 20 for approvals. |
 | [gate question](gate-question.md) | 19 | A question that a part of a build adds to the full gate. It can add a finding, or a line to a yes. It can take nothing away. The debt and the approval are two gate questions. |
 | [graph](graph.md) | 23 | Each requirement together with its document, its tests and the lines of code that they ran. chips makes it again for each question, and keeps no copy of it. |

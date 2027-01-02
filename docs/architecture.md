@@ -50,7 +50,7 @@ A plugin can have a dependency too, and then the core does not get it. These are
 
 | Crate | Version | Since | Who uses it | Why |
 |---|---|---|---|---|
-| `serde_json` | 1.0 | Day 12 | The plugins `chips verdicts`, since day 23 `chips graph`, and since day 24 `chips ask` | [It reads the report of a test tool](epics/take-verdicts/decisions/DD-serde-json-reads-the-report.md), and [it writes the strings of an answer](epics/graph/decisions/DD-graph-answer-is-json.md). `chips ask` takes [only a complete text](epics/ask/requirements/RQ-ask-takes-only-a-complete-text.md) from a reply in JSON |
+| `serde_json` | 1.0 | Day 12 | The plugins `chips verdicts`, since day 23 `chips graph`, since day 24 `chips ask`, and since day 25 `chips audit-request` and `chips audit` | [It reads the report of a test tool](epics/take-verdicts/decisions/DD-serde-json-reads-the-report.md), and [it writes the strings of an answer](epics/graph/decisions/DD-graph-answer-is-json.md). `chips ask` takes [only a complete text](epics/ask/requirements/RQ-ask-takes-only-a-complete-text.md) from a reply in JSON. `chips audit-request` writes [a request in JSON](epics/audit/requirements/RQ-audit-request-has-the-files-of-today.md), and `chips audit` reads the name of the model from it |
 | `ureq` | 3 | Day 24 | The plugin `chips ask` | [It speaks HTTPS](epics/ask/decisions/DD-ask-uses-a-library-for-https.md) |
 
 A crate can have optional parts, which Cargo calls features. The core turns the default features of
