@@ -1,0 +1,30 @@
+RQ-a-b: build: 
+RQ-a-b: receipt: 
+RQ-a-b: requirement: 
+RQ-a-b: run: 
+RQ-a-b: signature: 
+RQ-a-b: test: 
+RQ-a1: build: 
+RQ-a1: receipt: 
+RQ-a1: requirement: 
+RQ-a1: run: 
+RQ-a1: signature: 
+RQ-a1: test: 
+RQ-a: build: 
+RQ-a: receipt: 
+RQ-a: requirement: 
+RQ-a: run: features/house.feature:3  failed	
+RQ-a: run: features/house.feature:3  failed 
+RQ-a: run: features/house.feature:3  failed,
+RQ-a: run: features/house.feature:3  failed-
+RQ-a: run: features/house.feature:3  failed.
+RQ-a: run: features/house.feature:3  failed:
+RQ-a: run: features/house.feature:3  failed;
+RQ-a: signature: 
+RQ-a: test: 
+RQ-ab: build: 
+RQ-ab: receipt: 
+RQ-ab: requirement: 
+RQ-ab: run: 
+RQ-ab: signature: 
+RQ-ab: test: 

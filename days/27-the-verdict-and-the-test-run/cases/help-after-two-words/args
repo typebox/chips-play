@@ -1,0 +1,4 @@
+check-run
+.
+report.ndjson
+--help

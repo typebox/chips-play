@@ -1,0 +1,6 @@
+RQ-back-door: test: 
+RQ-door-bell: run: features/house.feature:35  pending
+RQ-door-bell: run: features/house.feature:38  undefined
+RQ-fire-exit: run: features/house.feature:11  missing
+RQ-garden-gate: run: features/garden.feature:4  unknown
+RQ-old-door: run: features/house.feature:24  failed

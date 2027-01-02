@@ -26,7 +26,7 @@ words that we do not write for this meaning. A word comes here on its day, and n
 | [diff](diff.md) | 22 | A text that says how files change: which lines go away, and which lines are new. `git diff` writes it. |
 | [epic](epic.md) | 0 | One subject of chips, with its own folder of documents. |
 | [evidence](evidence.md) | 5 | A verdict with its source: the tool, its version, the exact requirement and the exact build. A person types the verdict, the tool and the version. chips does not check that they are true. |
-| [finding](finding.md) | 13 | One thing that makes the gate say no. It has the id of a requirement, a word for the point that is wrong, and a reason. |
+| [finding](finding.md) | 13 | One thing that makes the gate or `chips check-run` say no. It has the id of a requirement, a word for the point that is wrong, and a reason or the place of a test. |
 | [fingerprint](fingerprint.md) | 1 | The SHA-256 of some bytes, as 64 characters. The same bytes always have the same fingerprint. |
 | [flag](flag.md) | 25 | One reason for a doubt, from an audit. It is a question for a person. |
 | [gate](gate.md) | 13 | The question before a release, with yes or no as its answer: does each requirement have a current receipt for this build? The gate of day 18 also takes a current waiver. The full gate of day 19 also asks for late debts, and since day 20 for approvals. |
@@ -57,6 +57,7 @@ words that we do not write for this meaning. A word comes here on its day, and n
 | [signer](signer.md) | 3 | A person whose public key is in the list of signers. |
 | [tag](tag.md) | 11 | A mark on a test that names the requirement that the test is for. It does not say that the test runs or passes. In a file of Gherkin it is a word with `@` before it, such as `@RQ-one-door`. In Rust it is the attribute `#[requirement("RQ-one-door")]`, and in C# the attribute `[Requirement("RQ-one-door")]`. In Python it is the marker `@pytest.mark.requirement("RQ-one-door")`. |
 | [term](term.md) | 14 | A word with a special meaning, with its own file in the dictionary. The file has the meaning and the words that we do not write for it. |
+| [test run](test-run.md) | 27 | One time that a test tool runs tests, from the start to the end. A report is about one test run. |
 | [trace](trace.md) | 21 | A text that names the files and the lines that the tests of one requirement ran, with the fingerprint of each file. It is old when one of these files or a test changed. |
 | [verdict](verdict.md) | 0 | What a judge says about a requirement: `pass` or `fail`. |
 | [waiver](waiver.md) | 18 | A file in which a person accepts that a requirement has no current receipt. It names the requirement, a reason and a last date, and it has a signature. |

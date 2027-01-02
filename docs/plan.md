@@ -13,7 +13,7 @@ can run them.
   their lenses (day 9), and to use the dictionary (day 14).
 - **Days 1 to 8** make the core. After day 8 the core is complete.
 - **Day 9** is the first day whose evidence chips records itself, with the build of day 8.
-- **Days 9 to 26** are plugins. You can leave each one out of a build.
+- **Days 9 to 27** are plugins. You can leave each one out of a build.
 
 ---
 
@@ -153,8 +153,8 @@ because everyone can read it.
 ### Day 12. Take the verdicts of a run
 You learn to take a verdict from a test tool, and not to run the tests yourself.
 - **Requirement:** `chips verdicts` prints `pass` for a requirement only when the report says that
-  each of its scenarios ran and passed. No other command uses this output. A skipped test is not a
-  pass.
+  each of its scenarios ran and passed. Since day 27, `chips check-run` uses this output too. A
+  skipped test is not a pass.
 - **Cases:** all pass; one fails; one is skipped; one is missing from the report; an empty report.
 - **Judge:** Reqnroll, which runs scenarios and writes two reports. chips reads one of them, and the
   other one must agree.
@@ -327,13 +327,25 @@ You learn to read the whole chain, from the fingerprint of day 1 to the person w
 - **New word:** chain.
 - **Needs:** each day before it.
 
+### Day 27. The verdict and the test run
+You learn to compare two records of one event, and to say no when one of them is not there.
+- **Requirement:** `chips check-run <folder> <report>` says yes only when the report shows a `pass`
+  for each receipt in the lock. Else it names the receipt, and the test that did not pass.
+- **Cases:** all agree; each word of day 12; a changed requirement; a receipt with no test; no
+  receipt at all; a broken signature, which changes nothing.
+- **Judge:** a second program on random repositories and reports. It also compares the answer with
+  `chips verdicts` and with the gate.
+- **What it does not say:** which program the tests ran, because a report does not name the build.
+  The gate still reads no report.
+- **New word:** test run.
+- **Needs:** days 10 and 12.
+
 ---
 
-## After day 26
+## After day 27
 
 More plugins, in no order yet. Each one answers a question:
 
-- **The verdict and the test run:** the receipt says "pass". Did the test tool say so too?
 - **A promise that is gone:** did a change lose a requirement with no message?
 - **How each promise is shown:** which requirements have no test, and did somebody decide that?
 - **Code with no promise:** which code does no requirement explain?

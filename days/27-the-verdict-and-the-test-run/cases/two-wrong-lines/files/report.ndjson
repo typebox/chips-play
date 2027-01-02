@@ -1,0 +1,29 @@
+{"testRunStarted":{"id":"run"}}
+{"source":{"uri":"features/house.feature","data":"Feature: The house\n\n  @RQ-one-door\n  Scenario: opens\n    Given a door\n    When it opens\n  @RQ-one-door\n  Scenario: closes\n    Given a door\n","mediaType":"text/x.cucumber.gherkin+plain"}}
+{"gherkinDocument":{"uri":"features/house.feature","feature":{"name":"x","children":[{"scenario":{"id":"s1","location":{"line":4,"column":3},"keyword":"Scenario","name":"s1","examples":[]}},{"scenario":{"id":"s2","location":{"line":8,"column":3},"keyword":"Scenario","name":"s2","examples":[]}}]}}}
+x
+{"pickle":{"id":"p-s1","uri":"features/house.feature","name":"x","steps":[],"astNodeIds":["s1"]}}
+{"testCase":{"id":"c-s1","pickleId":"p-s1","testSteps":[{"id":"t-s1-0","pickleStepId":"ps-0"},{"id":"t-s1-1","pickleStepId":"ps-1"}]}}
+y
+{"testCaseStarted":{"id":"a-s1-0","testCaseId":"c-s1","attempt":0}}
+{"testStepFinished":{"testCaseStartedId":"a-s1-0","testStepId":"t-s1-0","testStepResult":{"status":"PASSED","duration":{"seconds":0,"nanos":5}}}}
+{"testStepFinished":{"testCaseStartedId":"a-s1-0","testStepId":"t-s1-1","testStepResult":{"status":"PASSED","duration":{"seconds":0,"nanos":5}}}}
+{"testCaseFinished":{"testCaseStartedId":"a-s1-0","willBeRetried":false}}
+{"pickle":{"id":"p-s2","uri":"features/house.feature","name":"x","steps":[],"astNodeIds":["s2"]}}
+{"testCase":{"id":"c-s2","pickleId":"p-s2","testSteps":[{"id":"t-s2-0","pickleStepId":"ps-0"}]}}
+{"testCaseStarted":{"id":"a-s2-0","testCaseId":"c-s2","attempt":0}}
+{"testStepFinished":{"testCaseStartedId":"a-s2-0","testStepId":"t-s2-0","testStepResult":{"status":"PASSED","duration":{"seconds":0,"nanos":5}}}}
+{"testCaseFinished":{"testCaseStartedId":"a-s2-0","willBeRetried":false}}
+{"source":{"uri":"features/garden.feature","data":"Feature: The garden\n\n  @RQ-back-door\n  Scenario: locks\n    Given a door\n\n  @RQ-one-window\n  Scenario: shuts\n    Given a door\n","mediaType":"text/x.cucumber.gherkin+plain"}}
+{"gherkinDocument":{"uri":"features/garden.feature","feature":{"name":"x","children":[{"scenario":{"id":"g1","location":{"line":4,"column":3},"keyword":"Scenario","name":"g1","examples":[]}},{"scenario":{"id":"g2","location":{"line":8,"column":3},"keyword":"Scenario","name":"g2","examples":[]}}]}}}
+{"pickle":{"id":"p-g1","uri":"features/house.feature","name":"x","steps":[],"astNodeIds":["g1"]}}
+{"testCase":{"id":"c-g1","pickleId":"p-g1","testSteps":[{"id":"t-g1-0","pickleStepId":"ps-0"}]}}
+{"testCaseStarted":{"id":"a-g1-0","testCaseId":"c-g1","attempt":0}}
+{"testStepFinished":{"testCaseStartedId":"a-g1-0","testStepId":"t-g1-0","testStepResult":{"status":"PASSED","duration":{"seconds":0,"nanos":5}}}}
+{"testCaseFinished":{"testCaseStartedId":"a-g1-0","willBeRetried":false}}
+{"pickle":{"id":"p-g2","uri":"features/house.feature","name":"x","steps":[],"astNodeIds":["g2"]}}
+{"testCase":{"id":"c-g2","pickleId":"p-g2","testSteps":[{"id":"t-g2-0","pickleStepId":"ps-0"}]}}
+{"testCaseStarted":{"id":"a-g2-0","testCaseId":"c-g2","attempt":0}}
+{"testStepFinished":{"testCaseStartedId":"a-g2-0","testStepId":"t-g2-0","testStepResult":{"status":"PASSED","duration":{"seconds":0,"nanos":5}}}}
+{"testCaseFinished":{"testCaseStartedId":"a-g2-0","willBeRetried":false}}
+{"testRunFinished":{"success":true}}

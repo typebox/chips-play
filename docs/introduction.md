@@ -62,8 +62,8 @@ is not all that you want to know:
 
 - **It does not say that there is a test.** The gate reads only the receipts. Other commands of
   chips show which promises have no test.
-- **It does not say that the test passed.** A person types "pass", and no command compares that with
-  the report of the test tool.
+- **It does not say that the test passed.** A person types "pass". `chips check-run` can compare
+  that with the report of some test tools. But the gate does not ask for it.
 - **It does not say that the test used this program.** chips takes the fingerprint of the file that
   you name.
 - **It does not say that the person was careful.** A person can sign and not read.
@@ -200,7 +200,8 @@ This is what each day adds.
   requirement, its tests and its code, and shows each doubt of the model as a flag. A flag is a
   question for a person, and no gate reads it.
 - **Behind the yes.** Day 26 shows what stands behind the yes for one requirement: each file, its
-  fingerprint and the signer.
+  fingerprint and the signer. Day 27 compares each receipt with the report of the test tool. A
+  person can do that before they sign.
 
 The cases of all days run with one command, `cargo test`. chips can find the tests that are written
 in Gherkin, but its own cases are not in that language. So people still check two things: that each

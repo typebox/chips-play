@@ -40,4 +40,5 @@ document can move to another epic and keep its id.
 | [The Call of a Model](ask/README.md) | 24 | chips sends one request to an AI model, and keeps the exact bytes of both sides. It never shows a reply that has no record. |
 | [The Audit](audit/README.md) | 25 | An AI model compares a requirement with its tests and its code, and raises flags. A flag is a question for a person, and no gate reads it. |
 | [The Chain](chain/README.md) | 26 | What stands behind the yes for one requirement? chips shows each file, its fingerprint and the signer, or the findings of the gate. |
+| [The Receipt and the Test Run](check-run/README.md) | 27 | The receipt says `pass`. Did the test tool say so too? chips compares each receipt with the report, and names each point that does not agree. |
 | [Foundations](foundations/README.md) | all | The choices for all of chips and for this repository: who the judge is, what is in a build, and how we write. |

@@ -1,0 +1,24 @@
+{"testRunStarted":{"id":"run"}}
+{"source":{"uri":"features/house.feature","data":"Feature: x\n  @RQ-a\n  Scenario: RQ-a\n    Given a door\n  @RQ-a-b\n  Scenario: RQ-a-b\n    Given a door\n  @RQ-a1\n  Scenario: RQ-a1\n    Given a door\n  @RQ-ab\n  Scenario: RQ-ab\n    Given a door\n","mediaType":"text/x.cucumber.gherkin+plain"}}
+{"gherkinDocument":{"uri":"features/house.feature","feature":{"name":"x","children":[{"scenario":{"id":"s0","location":{"line":3,"column":3},"keyword":"Scenario","name":"s0","examples":[]}},{"scenario":{"id":"s1","location":{"line":6,"column":3},"keyword":"Scenario","name":"s1","examples":[]}},{"scenario":{"id":"s2","location":{"line":9,"column":3},"keyword":"Scenario","name":"s2","examples":[]}},{"scenario":{"id":"s3","location":{"line":12,"column":3},"keyword":"Scenario","name":"s3","examples":[]}}]}}}
+{"pickle":{"id":"p-s0","uri":"features/house.feature","name":"x","steps":[],"astNodeIds":["s0"]}}
+{"testCase":{"id":"c-s0","pickleId":"p-s0","testSteps":[{"id":"t-s0-0","pickleStepId":"ps-0"}]}}
+{"testCaseStarted":{"id":"a-s0-0","testCaseId":"c-s0","attempt":0}}
+{"testStepFinished":{"testCaseStartedId":"a-s0-0","testStepId":"t-s0-0","testStepResult":{"status":"FAILED","duration":{"seconds":0,"nanos":5}}}}
+{"testCaseFinished":{"testCaseStartedId":"a-s0-0","willBeRetried":false}}
+{"pickle":{"id":"p-s1","uri":"features/house.feature","name":"x","steps":[],"astNodeIds":["s1"]}}
+{"testCase":{"id":"c-s1","pickleId":"p-s1","testSteps":[{"id":"t-s1-0","pickleStepId":"ps-0"}]}}
+{"testCaseStarted":{"id":"a-s1-0","testCaseId":"c-s1","attempt":0}}
+{"testStepFinished":{"testCaseStartedId":"a-s1-0","testStepId":"t-s1-0","testStepResult":{"status":"PASSED","duration":{"seconds":0,"nanos":5}}}}
+{"testCaseFinished":{"testCaseStartedId":"a-s1-0","willBeRetried":false}}
+{"pickle":{"id":"p-s2","uri":"features/house.feature","name":"x","steps":[],"astNodeIds":["s2"]}}
+{"testCase":{"id":"c-s2","pickleId":"p-s2","testSteps":[{"id":"t-s2-0","pickleStepId":"ps-0"}]}}
+{"testCaseStarted":{"id":"a-s2-0","testCaseId":"c-s2","attempt":0}}
+{"testStepFinished":{"testCaseStartedId":"a-s2-0","testStepId":"t-s2-0","testStepResult":{"status":"FAILED","duration":{"seconds":0,"nanos":5}}}}
+{"testCaseFinished":{"testCaseStartedId":"a-s2-0","willBeRetried":false}}
+{"pickle":{"id":"p-s3","uri":"features/house.feature","name":"x","steps":[],"astNodeIds":["s3"]}}
+{"testCase":{"id":"c-s3","pickleId":"p-s3","testSteps":[{"id":"t-s3-0","pickleStepId":"ps-0"}]}}
+{"testCaseStarted":{"id":"a-s3-0","testCaseId":"c-s3","attempt":0}}
+{"testStepFinished":{"testCaseStartedId":"a-s3-0","testStepId":"t-s3-0","testStepResult":{"status":"FAILED","duration":{"seconds":0,"nanos":5}}}}
+{"testCaseFinished":{"testCaseStartedId":"a-s3-0","willBeRetried":false}}
+{"testRunFinished":{"success":true}}

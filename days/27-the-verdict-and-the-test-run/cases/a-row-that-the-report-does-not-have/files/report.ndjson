@@ -1,0 +1,13 @@
+{"testRunStarted":{"id":"run"}}
+{"source":{"uri":"features/house.feature","data":"Feature: The house\n\n  @RQ-one-door\n  Scenario Outline: opens\n    Given a <kind> door\n    Examples:\n      | kind |\n      | red  |\n      | blue |\n","mediaType":"text/x.cucumber.gherkin+plain"}}
+{"gherkinDocument":{"uri":"features/house.feature","feature":{"name":"x","children":[{"scenario":{"id":"s1","location":{"line":4,"column":3},"keyword":"Scenario","name":"s1","examples":[{"location":{"line":6},"tableBody":[{"id":"s1-r00","cells":[]},{"id":"s1-r01","cells":[]}]}]}}]}}}
+{"pickle":{"id":"p-s1-00","uri":"features/house.feature","name":"x","steps":[],"astNodeIds":["s1","s1-r00"]}}
+{"testCase":{"id":"c-s1-00","pickleId":"p-s1-00","testSteps":[{"id":"t-s1-00-0","pickleStepId":"ps-0"}]}}
+{"testCaseStarted":{"id":"a-s1-00-0","testCaseId":"c-s1-00","attempt":0}}
+{"testStepFinished":{"testCaseStartedId":"a-s1-00-0","testStepId":"t-s1-00-0","testStepResult":{"status":"PASSED","duration":{"seconds":0,"nanos":5}}}}
+{"testCaseFinished":{"testCaseStartedId":"a-s1-00-0","willBeRetried":false}}
+{"testCase":{"id":"c-s1-01","pickleId":"p-s1-01","testSteps":[{"id":"t-s1-01-0","pickleStepId":"ps-0"}]}}
+{"testCaseStarted":{"id":"a-s1-01-0","testCaseId":"c-s1-01","attempt":0}}
+{"testStepFinished":{"testCaseStartedId":"a-s1-01-0","testStepId":"t-s1-01-0","testStepResult":{"status":"PASSED","duration":{"seconds":0,"nanos":5}}}}
+{"testCaseFinished":{"testCaseStartedId":"a-s1-01-0","willBeRetried":false}}
+{"testRunFinished":{"success":true}}

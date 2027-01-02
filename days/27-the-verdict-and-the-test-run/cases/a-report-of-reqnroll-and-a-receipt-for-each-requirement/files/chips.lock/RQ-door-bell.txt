@@ -1,0 +1,7 @@
+receipt: 1
+requirement: RQ-door-bell
+requirement-sha256: 84ddd2fbe7112d450e599622aee92eb782bbe268678dcf937c47ac7d53e9d356
+build-sha256: 221dd9a75970db077b86f8a4b7a3ea9645dad8c532e27f8cae0fbd940674fa0f
+verdict: pass
+tool: door-test
+tool-version: 2.1.0

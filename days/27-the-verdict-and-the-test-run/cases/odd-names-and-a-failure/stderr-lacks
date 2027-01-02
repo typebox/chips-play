@@ -1,0 +1,12 @@
+RQ-one-door: build: 
+RQ-one-door: receipt: 
+RQ-one-door: requirement: 
+RQ-one-door: run: features/das höuse/a door.feature:8  skipped	
+RQ-one-door: run: features/das höuse/a door.feature:8  skipped 
+RQ-one-door: run: features/das höuse/a door.feature:8  skipped,
+RQ-one-door: run: features/das höuse/a door.feature:8  skipped-
+RQ-one-door: run: features/das höuse/a door.feature:8  skipped.
+RQ-one-door: run: features/das höuse/a door.feature:8  skipped:
+RQ-one-door: run: features/das höuse/a door.feature:8  skipped;
+RQ-one-door: signature: 
+RQ-one-door: test: 

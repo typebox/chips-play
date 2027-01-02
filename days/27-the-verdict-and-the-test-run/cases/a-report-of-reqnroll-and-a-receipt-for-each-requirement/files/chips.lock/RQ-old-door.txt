@@ -1,0 +1,7 @@
+receipt: 1
+requirement: RQ-old-door
+requirement-sha256: a66a4cd416450853c527dae1e127f3bff33d4fbc527f7035c818c1af351a05de
+build-sha256: 221dd9a75970db077b86f8a4b7a3ea9645dad8c532e27f8cae0fbd940674fa0f
+verdict: pass
+tool: door-test
+tool-version: 2.1.0
